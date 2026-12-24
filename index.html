@@ -14,8 +14,8 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#home" aria-label="Asim home"><span class="brand-mark">A.</span><span>ASIM MAMMADRZAYEV</span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav">
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span></button>
+    <nav class="nav" id="site-navigation">
       <a href="#about">About</a>
       <a href="#stack">Stack</a>
       <a href="#projects">Projects</a>
@@ -36,7 +36,7 @@
         </div>
         <div class="hero-meta">
           <div><span class="meta-label">CURRENT FOCUS</span><strong>Systems · Networking · Security</strong></div>
-          <div><span class="meta-label">EDUCATION</span><strong>Computer Engineering / OYU</strong></div>
+          <div><span class="meta-label">BUILDING NOW</span><strong>NetPulse · Network diagnostics</strong></div>
         </div>
       </div>
       <div class="hero-visual">
@@ -82,16 +82,16 @@
       <div class="projects-title"><h2>Things I've<br><span class="muted">worked on.</span></h2><span class="project-count">04 PROJECTS</span></div>
       <div class="project-list">
         <article class="project">
-          <div class="project-index">01</div><div class="project-main"><div class="project-top"><h3>Home Server</h3><span class="project-type">INFRASTRUCTURE</span></div><p>Built and administered an Ubuntu Linux server using repurposed consumer-grade hardware to provide accessible self-hosted services. Configured OpenSSH and Pi-hole.</p><div class="project-tags"><span>Ubuntu</span><span>OpenSSH</span><span>Pi-hole</span><span>Self-hosting</span></div></div><div class="project-arrow">↗</div>
+          <div class="project-index">01</div><div class="project-main"><div class="project-top"><h3>Home Server</h3><span class="project-type">INFRASTRUCTURE</span></div><p>Built and administered an Ubuntu Linux server using repurposed consumer-grade hardware to provide accessible self-hosted services. Configured OpenSSH and Pi-hole.</p><div class="project-tags"><span>Ubuntu</span><span>OpenSSH</span><span>Pi-hole</span><span>Self-hosting</span></div></div><div class="project-arrow" aria-hidden="true">↗</div>
         </article>
         <article class="project">
-          <div class="project-index">02</div><div class="project-main"><div class="project-top"><h3>NetPulse</h3><span class="project-type">OCT 2026 — CURRENT</span></div><p>A Python network diagnostic tool using standard libraries for basic network reconnaissance, including port scanning, DNS lookup and latency checks. Supports JSON and CSV result importing.</p><div class="project-tags"><span>Python</span><span>Networking</span><span>JSON</span><span>CSV</span></div></div><div class="project-arrow">↗</div>
+          <div class="project-index">02</div><div class="project-main"><div class="project-top"><h3>NetPulse</h3><span class="project-type">NETWORK DIAGNOSTICS</span></div><p>A Python toolkit for practical network diagnostics: check ports, resolve DNS and measure latency. Run it locally or deploy it on your server with Docker, then use its local web dashboard to inspect results. Supports JSON and CSV result importing.</p><div class="project-tags"><span>Python</span><span>Docker</span><span>Local dashboard</span><span>DNS</span><span>Latency</span><span>JSON / CSV</span></div></div><div class="project-arrow" aria-hidden="true">↗</div>
         </article>
         <article class="project">
-          <div class="project-index">03</div><div class="project-main"><div class="project-top"><h3>Port-Scanner</h3><span class="project-type">AUG 2026 — SEP 2026</span></div><p>A simple and lightweight TCP port scanner written in Python using standard libraries for basic network reconnaissance.</p><div class="project-tags"><span>Python</span><span>TCP</span><span>Networking</span></div></div><div class="project-arrow">↗</div>
+          <div class="project-index">03</div><div class="project-main"><div class="project-top"><h3>Port-Scanner</h3><span class="project-type">NETWORKING</span></div><p>A simple and lightweight TCP port scanner written in Python using standard libraries for basic network reconnaissance.</p><div class="project-tags"><span>Python</span><span>TCP</span><span>Networking</span></div></div><div class="project-arrow" aria-hidden="true">↗</div>
         </article>
         <article class="project">
-          <div class="project-index">04</div><div class="project-main"><div class="project-top"><h3>LeadProof</h3><span class="project-type">OCT 2026</span></div><p>An auditing system for real-estate sales calls. Gemini extracts facts with supporting quotes, code verifies each quote and makes the decision, and the head of sales approves the action.</p><div class="project-tags"><span>Python</span><span>Gemini</span><span>Automation</span><span>Auditing</span></div></div><div class="project-arrow">↗</div>
+          <div class="project-index">04</div><div class="project-main"><div class="project-top"><h3>LeadProof</h3><span class="project-type">AUDITING & AUTOMATION</span></div><p>An auditing system for real-estate sales calls. Gemini extracts facts with supporting quotes, code verifies each quote and makes the decision, and the head of sales approves the action.</p><div class="project-tags"><span>Python</span><span>Gemini</span><span>Automation</span><span>Auditing</span></div></div><div class="project-arrow" aria-hidden="true">↗</div>
         </article>
       </div>
       <div class="projects-foot"><span>MORE EXPERIMENTS & CODE</span><a class="inline-link" href="https://github.com/void-syntax" target="_blank" rel="noreferrer">Visit GitHub profile <span>↗</span></a></div>
@@ -102,11 +102,11 @@
       <div class="journey-grid">
         <div><h2>Always in<br><span class="muted">progress.</span></h2><div class="education-card"><span class="card-kicker">EDUCATION / 2025 — PRESENT</span><h3>Bachelor of Computer Engineering</h3><p>Odlar Yurdu University</p><span class="education-mark">OYU</span></div></div>
         <div class="events"><span class="card-kicker">EVENTS & PARTICIPATION</span>
-          <div class="event"><span class="event-date">MAY 2026</span><div><b>OYU Game Jam Hackathon</b><small>Xsolla & Odlar Yurdu University</small></div></div>
-          <div class="event"><span class="event-date">OCT 2026</span><div><b>NeuroBridge Hackathon</b><small>Starnest Academy, OMNI AI Summit & Azercell</small></div></div>
-          <div class="event"><span class="event-date">OCT 2026</span><div><b>ICPC Programming Contest</b><small>ICPC</small></div></div>
+          <div class="event"><span class="event-date">MAY 2025</span><div><b>OYU Game Jam Hackathon</b><small>Xsolla & Odlar Yurdu University</small></div></div>
+          <div class="event"><span class="event-date">OCT 2025</span><div><b>NeuroBridge Hackathon</b><small>Starnest Academy, OMNI AI Summit & Azercell</small></div></div>
+          <div class="event"><span class="event-date">OCT 2025</span><div><b>ICPC Programming Contest</b><small>ICPC</small></div></div>
           <div class="event"><span class="event-date">JAN 2026</span><div><b>Gamepons Game Jam</b><small>GamePons</small></div></div>
-          <div class="event"><span class="event-date">NOV 2026</span><div><b>OYU Cyber AI Hackathon</b><small>Odlar Yurdu University</small></div></div>
+          <div class="event"><span class="event-date">NOV 2025</span><div><b>OYU Cyber AI Hackathon</b><small>Odlar Yurdu University</small></div></div>
         </div>
       </div>
       <div class="language-row"><span class="card-kicker">LANGUAGES</span><div class="language-list"><span>Russian <small>NATIVE</small></span><span>English <small>UPPER-INTERMEDIATE</small></span><span>Azerbaijani <small>UPPER-INTERMEDIATE</small></span><span>Turkish <small>INTERMEDIATE</small></span></div></div>
